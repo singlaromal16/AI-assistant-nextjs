@@ -1,10 +1,11 @@
 "use client";
 
 import { useState } from "react";
+import {Tone} from "@/types/Tone"
 
 export default function WritingAssistant() {
   const [text, setText] = useState("");
-  const [tone, setTone] = useState<Ton>("professional");
+  const [tone, setTone] = useState<Tone>("professional");
   const [result, setResult] = useState("");
   const [loading, setLoading] = useState(false);
   const [error, setError] = useState("");
