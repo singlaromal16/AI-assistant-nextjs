@@ -2,6 +2,9 @@
 
 An AI-powered writing assistant built with **Next.js, TypeScript, Tailwind CSS, and Google Gemini API**. This application helps users transform rough text into clear, polished writing using different writing tones.
 
+## Links
+https://ai-assistant-nextjs-one.vercel.app/
+
 ## Features
 
 - **AI Text Improvement** – Improve text using AI.
