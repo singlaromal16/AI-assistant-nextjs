@@ -30,6 +30,8 @@ export default function WritingAssistant() {
         body: JSON.stringify({ text, tone }),
       });
 
+      console.log(response);
+
       const data = await response.json();
 
       if (!response.ok) {
